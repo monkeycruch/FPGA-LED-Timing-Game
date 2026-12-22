@@ -1,0 +1,9 @@
+*.asv
+*.bak
+*.log
+*.jou
+*.sof
+db/
+incremental_db/
+output_files/
+.env
